@@ -56,9 +56,3 @@ View the interactive Tableau dashboard here:
 
 ---
 
-## Key Takeaways
-This project demonstrates my ability to:
-- Build **clear, business-focused dashboards**
-- Analyse **sales and customer data**
-- Translate data into **actionable insights**
-- Communicate trends effectively using **Tableau**
