@@ -1,4 +1,5 @@
-Sales & Customer Performance Dashboard (Tableau)
+# Sales & Customer Performance Dashboard (Tableau)
+
 
 Analysis of sales performance, customer behaviour, and product trends using Tableau to support business decision-making.
 
