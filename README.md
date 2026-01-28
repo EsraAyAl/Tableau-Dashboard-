@@ -27,7 +27,7 @@ Data Visualisation
 📄 Dashboard (PDF)
 
 View the interactive Tableau dashboard here:
-[👉 Sales & Customer Performance Dashboard](https://public.tableau.com/app/profile/esra.sen/viz/TableauWorkbook_17333986870740/Dashboard1)
+(https://public.tableau.com/app/profile/esra.sen/viz/TableauWorkbook_17333986870740/Dashboard1)
 
 Key Metrics
 
@@ -64,3 +64,15 @@ Customer Behaviour: Shows the proportion of purchasing vs non-purchasing custome
 Time-Based Trends: Highlights monthly changes in sales and demand
 
 Operational Insight: Uses delivery metrics to assess efficiency
+
+Key Takeaways
+
+This project demonstrates my ability to:
+
+Build clear, business-focused dashboards
+
+Analyse sales and customer data
+
+Translate data into actionable insights
+
+Communicate trends effectively using Tableau
